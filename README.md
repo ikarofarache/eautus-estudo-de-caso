@@ -8,6 +8,10 @@
 - **O que entreguei:** uma extensão de navegador que reúne o acervo da unidade, mostra os processos parados e tem 76 testes automatizados.
 - **Cuidados:** LGPD, permissões mínimas, dados guardados no navegador e regras que podem ser explicadas.
 
+![Painel do eAutus com o total do acervo, as faixas de dias parado e a lista de filas](imagens/painel-dados-ficticios.png)
+
+*Painel da unidade em ambiente de demonstração. Todos os dados são fictícios.*
+
 ## O que é
 
 O eAutus é uma extensão para Google Chrome que ajuda quem trabalha no PJe (Processo Judicial Eletrônico) a enxergar o acervo da unidade e os processos parados.
@@ -33,6 +37,10 @@ Antes da extensão, eu controlava prazos em planilhas com alerta visual para os 
 | Contar processos | Risco de contar duas vezes | Cada processo conta uma vez só |
 | Trabalhar no PJe | O número não diz a urgência | Um selo mostra há quantos dias o processo está parado |
 | Usar textos prontos | Copiar de arquivos soltos | Um atalho cola o modelo que a pessoa escolher |
+
+![Lista de processos fictícios com um selo colorido que mostra há quantos dias cada um está parado](imagens/selos-dados-ficticios.png)
+
+*Selos em uma tela simulada do PJe, com processos e partes fictícios.*
 
 A tabela compara o modo de trabalhar. Não apresento aqui números de uso nem de resultado.
 
