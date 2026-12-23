@@ -2,7 +2,15 @@
 
 **Como transformei a rotina de uma secretaria judicial em regras testáveis e numa extensão de navegador.**
 
-O eAutus é uma extensão para Google Chrome que ajuda quem trabalha no PJe (Processo Judicial Eletrônico) a enxergar o acervo da unidade e os processos parados. Eu levantei os requisitos, defini as regras de negócio e conduzi o desenvolvimento, os testes e a revisão de segurança e privacidade.
+## Resumo
+
+- **Meu papel:** levantei os requisitos, defini as regras de negócio e os critérios de aceite, e conduzi o desenvolvimento, os testes e a revisão de segurança e privacidade.
+- **O que entreguei:** uma extensão de navegador que reúne o acervo da unidade, mostra os processos parados e tem 76 testes automatizados.
+- **Cuidados:** LGPD, permissões mínimas, dados guardados no navegador e regras que podem ser explicadas.
+
+## O que é
+
+O eAutus é uma extensão para Google Chrome que ajuda quem trabalha no PJe (Processo Judicial Eletrônico) a enxergar o acervo da unidade e os processos parados.
 
 > Este repositório é um relato do projeto. Ele não contém o código-fonte nem dados de processos, partes ou usuários. Todos os exemplos são fictícios. O eAutus é um projeto independente, não é um produto oficial de tribunal nem do CNJ.
 
@@ -23,7 +31,7 @@ Antes da extensão, eu controlava prazos em planilhas com alerta visual para os 
 | Ver o acervo | Abrir uma fila por vez | Um painel reúne todas as filas do perfil |
 | Achar processos parados | Comparar datas à mão | Dias parado calculados, com semáforo e filtros |
 | Contar processos | Risco de contar duas vezes | Cada processo conta uma vez só |
-| Trabalhar no PJe | O número não diz a urgência | Um selo mostra os dias ao lado do número |
+| Trabalhar no PJe | O número não diz a urgência | Um selo mostra há quantos dias o processo está parado |
 | Usar textos prontos | Copiar de arquivos soltos | Um atalho cola o modelo que a pessoa escolher |
 
 A tabela compara o modo de trabalhar. Não apresento aqui números de uso nem de resultado.
