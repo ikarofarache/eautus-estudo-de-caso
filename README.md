@@ -88,14 +88,9 @@ O projeto também tem um roteiro de teste no navegador, com um PJe simulado. Os 
 
 ## Onde entra a IA
 
-O eAutus **não usa IA para analisar processos**. As classificações vêm de regras fixas, que dão sempre o mesmo resultado e podem ser explicadas. Escolhi esse caminho por causa da privacidade e da necessidade de conferir cada resposta.
+O eAutus **não usa IA para analisar processos.** As classificações vêm de regras fixas, que dão sempre o mesmo resultado e podem ser explicadas. Escolhi esse caminho por causa da privacidade.
 
-Usei assistentes de IA, como o Claude e o Google Antigravity, **para desenvolver o projeto**. Meu papel foi:
-
-1. descrever o problema e as regras com exemplos e exceções;
-2. conferir as respostas com o conhecimento da rotina;
-3. apontar erros e transformar as correções em novas regras e testes;
-4. definir limites de privacidade e o que a ferramenta não pode fazer.
+Usei assistentes de IA no desenvolvimento, sob minha direção: defini as regras, os exemplos e os limites, conferi as respostas com o conhecimento da rotina e transformei os erros em novos testes.
 
 ## Decisões de projeto
 
